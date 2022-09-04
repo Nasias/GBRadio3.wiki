@@ -26,3 +26,12 @@ To do this, you can either change your primary channel on the Device config sect
 ![image](https://user-images.githubusercontent.com/2203889/188326912-fe61605a-1e97-4e92-abbf-a64371efbaca.png)
 
 ![image](https://user-images.githubusercontent.com/2203889/188326894-ad5fd46a-b6c6-4f9e-8e1b-d8a8b420c52f.png)
+
+# Import a channel
+If someone has shared a GBRadio 3 export code with you, you can import a channel and some of its settings directly in to your Channel section.
+
+Access the Add new channel screen and paste your code in to the Import channel section, clicking Accept when ready.
+
+![image](https://user-images.githubusercontent.com/2203889/188327092-2cb7e732-f4f9-4549-a4d7-a3c6f7f6c2ea.png)
+
+Your channel's frequency must be unique. If it already exists, importing the code will overwrite your current settings with the new ones. If this happens you should re-apply any custom settings you made.
