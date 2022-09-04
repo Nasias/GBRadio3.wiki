@@ -1,4 +1,4 @@
-#Channel settings
+# Channel settings
 
 ![image](https://user-images.githubusercontent.com/2203889/188327238-92842c75-4c37-4360-bdec-0bc67caf76be.png)
 
