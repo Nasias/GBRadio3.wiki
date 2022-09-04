@@ -37,3 +37,15 @@
 10. Play sounds (for yourself only) when you receive a notification.
 11. The time between automatically emoting when you receive a message. This helps prevent you from unintentionally spamming emotes when you're listening in on busy frequencies. Note that this cooldown is shared between channels, so if one channel sets a cooldown of 30 seconds, all receive emotes will be put on a 30 second cooldown when receiving a message on this channel.
 12. The time between playing audio when you receive a message. The same cooldown logic applies as in #11.
+
+# Transmitter settings
+
+sdfsf
+
+# Admin settings
+
+![image](https://user-images.githubusercontent.com/2203889/188328276-13239933-8bb2-45c1-a356-99d5af967fe4.png)
+
+1. View channel users listening it on this frequency by clicking Refresh user list.
+2. Export channel settings by selecting the export code and copying it with CTRL + C. This code can be shared with others and imported in to their Channel section.
+3. Delete a channel.
